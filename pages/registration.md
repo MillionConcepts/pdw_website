@@ -1,3 +1,3 @@
 ### Registration
 
-Registration will open soon. Please fill out this [Indication of Interest form](https://docs.google.com/forms/d/e/1FAIpQLSfpg5M70Nh6WgcAhBpfTsbpm9NnsEQwo6BVz8Ga_5ebeAriGA/viewform) to be notified when that happens.
+Registration is now open [at this link](https://solarsystem.events/event/22/). The in-person registration fee is $100. Registration is open until Feb 28, 2027.

@@ -20,9 +20,9 @@ site:
 | Registration fee | $100 |
 | Virtual registration fee | $0 |
 | Abstract fee | $0 USD |
-| Abstracts due | TBD |
-| Abstract notifications | TBD |
-| Registration closes | TBD |
+| Abstracts due | Feb. 28, 2027 |
+| Abstract notifications | April 1, 2027 |
+| Registration closes | May 15, 2027 |
 | Travel Stipend Appplications Due | January 31, 2027 |
 | Travel Stipend Notifications | February 15, 2027 |
 
